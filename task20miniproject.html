@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahab Khan | Auth System</title>
+    <link rel="stylesheet" href="task20miniproject.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <!-- AUTH CARD (Login & Signup) -->
+        <div id="auth-card" class="card">
+            <!-- Login View -->
+            <div id="login-view">
+                <h2>Welcome Back</h2>
+                <div class="input-group">
+                    <input type="text" id="login-email" placeholder="Email Address">
+                    <input type="password" id="login-pass" placeholder="Password">
+                </div>
+                <button onclick="handleLogin()">Login</button>
+                <p>No account? <span class="link" onclick="toggleAuth()">Sign Up</span></p>
+            </div>
+
+            <!-- Signup View -->
+            <div id="signup-view" class="hidden">
+                <h2>Create Account</h2>
+                <div class="input-group">
+                    <input type="text" id="signup-name" placeholder="Full Name">
+                    <input type="email" id="signup-email" placeholder="Email Address">
+                    <input type="password" id="signup-pass" placeholder="Password">
+                </div>
+                <button onclick="handleSignup()">Sign Up</button>
+                <p>Have an account? <span class="link" onclick="toggleAuth()">Login</span></p>
+            </div>
+        </div>
+
+        <!-- DASHBOARD (Visible after login) -->
+        <div id="dashboard" class="card hidden">
+            <div class="profile-header">
+                <img src="shahab.png" alt="Shahab Khan" class="profile-img">
+                <h1 id="user-title">Shahab Khan</h1>
+                <p class="role">Frontend Developer</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item"><strong>6+</strong><br>Global Clients</div>
+                <div class="stat-item"><strong>1+</strong><br>Years Exp.</div>
+            </div>
+
+            <!-- Refresh Loader -->
+            <div id="loader" class="hidden">
+                <div class="spinner"></div>
+                <p>Syncing account data...</p>
+            </div>
+
+            <div class="button-group">
+                <button id="refresh-btn" class="secondary-btn">Refresh Account</button>
+                <button id="logout-btn" class="danger-btn">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="task20miniproject.js"></script>
+</body>
+</html>
